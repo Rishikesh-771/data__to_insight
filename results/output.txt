@@ -1,0 +1,2 @@
+Most frequent mutation type: single nucleotide variant (Count: 18)
+Pathogenic frequency (average): 0.30434782608695654
