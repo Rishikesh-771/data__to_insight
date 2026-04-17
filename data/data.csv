@@ -1,0 +1,26 @@
+id,type,clinical
+rs78603756,single nucleotide variant,benign
+rs150356989,single nucleotide variant,benign
+rs35578914,indel, benign
+rs112222971,single nucleotide variant,benign
+rs138528005,single nucleotide variant,benign
+rs13342026,single nucleotide variant,benign
+rs78612526,single nucleotide variant,benign
+rs8071278,single nucleotide variant,benign
+rs7223952,single nucleotide variant,benign
+rs11659028,single nucleotide variant,benign
+rs116585239,single nucleotide variant,benign
+rs8176323,single nucleotide variant,benign
+rs8176322,single nucleotide variant,benign
+rs12516,single nucleotide variant,benign
+rs8176318,single nucleotide variant,benign
+rs56108540,single nucleotide variant,benign
+rs431825382,indel,pathogenic
+rs201196020,single nucleotide variant,benign
+rs80359883,deletion,pathogenic
+rs886040305,indel,pathogenic
+rs886040306,indel,pathogenic
+rs2545873293,indel,pathogenic
+rs80357336,single nucleotide variant,pathogenic
+rs80357258,single nucleotide variant,pathogenic
+
